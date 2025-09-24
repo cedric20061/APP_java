@@ -49,6 +49,5 @@ public class Exo4 {
         System.out.printf("%-10s %-15s %-15s %-15d%n", "", "", "TOTAL (€)", totalCA);
 
         sc.close();
-		sc.close();
 	}
 }
